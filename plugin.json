@@ -1,0 +1,17 @@
+{
+  "name": "dat-pareto-80-20-root-driver",
+  "displayName": "Pareto (80/20) Concentration Analysis to Isolate Core Revenue Drivers (Phân tích tập trung Pareto (80/20) tìm động lực doanh thu cốt lõi)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-pareto-80-20-root-driver",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Pareto (80/20) Concentration Analysis to Isolate Core Revenue Drivers | Phân tích tập trung Pareto (80/20) tìm động lực doanh thu cốt lõi - Thực hiện phân tích Pareto 80/20 trên SKU",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-pareto-80-20-root-driver (Phân tích tập trung Pareto (80/20) tìm động lực doanh thu cốt lõi) to my current task",
+    "Validate inputs and checklist for dat-pareto-80-20-root-driver"
+  ]
+}
